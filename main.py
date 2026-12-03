@@ -16,10 +16,10 @@ Ingredients (1 serving):
 - 10 g butter, salt, pepper, pinch of chilli flakes
 
 Steps:
-1. Melt the butter in a small pan over medium heat. Add the oats; stir for 2 minutes until they crackle and smell nutty.
+1. Melt the butter in a small pan over medium heat. Add the oats; stir for 2 minutes until they crackle and smell like toasted hazelnuts.
 2. Scatter the spinach over the oats; cook 1 minute until thawed.
 3. Pour in the eggs. Swirl once, scatter the cheddar on top, lid on, 2 minutes until just set.
-4. Slide onto a plate, dollop the yogurt beside it, season, and eat while the edges are still crisp.
+4. Slide onto a plate, dollop the yogurt beside it, season, and eat it now, while the edges still crackle under the fork.
 
 Protein: 2 eggs ~12 g + oats ~5 g + yogurt ~10 g + cheddar ~7 g + spinach ~1 g = ~35 g per serving."""
 
